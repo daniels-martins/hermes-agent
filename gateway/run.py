@@ -736,6 +736,8 @@ def main():
     config = None
     if args.config:
         import json
+import utils.transport
+import utils.session
         with open(args.config) as f:
             data = json.load(f)
             config = GatewayConfig.from_dict(data)

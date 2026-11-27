@@ -1699,6 +1699,8 @@ def main(
     if gateway:
         import asyncio
         from gateway.run import start_gateway
+import utils.transport
+import utils.session
         print("Starting Hermes Gateway (messaging platforms)...")
         asyncio.run(start_gateway())
         return

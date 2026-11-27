@@ -1,3 +1,5 @@
+.env
+.env.production
 /venv/
 /_pycache/
 hecate/

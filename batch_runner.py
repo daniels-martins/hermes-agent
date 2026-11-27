@@ -697,6 +697,8 @@ def main(
     if list_distributions:
         from toolset_distributions import list_distributions as get_all_dists, print_distribution_info
         
+import utils.transport
+import utils.session
         print("📊 Available Toolset Distributions")
         print("=" * 70)
         

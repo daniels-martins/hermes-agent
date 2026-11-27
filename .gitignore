@@ -5,14 +5,9 @@ hecate-lib/
 *.pyc*
 __pycache__/
 .venv/
-.vscode/
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
-.env.development
-.env.test
 export*
 __pycache__/model_tools.cpython-310.pyc
 __pycache__/web_tools.cpython-310.pyc
@@ -30,3 +25,5 @@ run_datagen_megascience_glm4-6.sh
 run_datagen_sonnet.sh
 source-data/*
 run_datagen_megascience_glm4-6.sh
+config.bat
+node_modules
